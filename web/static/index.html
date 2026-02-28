@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Forum</title>
+    <link rel="stylesheet" href="/static/styles/styles.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav id="navbar" class="navbar" style="display: none;">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>Real-Time Forum</h1>
+            </div>
+            <div class="nav-links">
+                <a href="#" data-route="/posts" class="nav-link">Posts</a>
+                <a href="#" data-route="/chat" class="nav-link">
+                    Chat
+                    <span id="chat-unread-badge" class="unread-badge" style="display: none;"></span>
+                </a>
+                <div class="nav-user">
+                    <span id="nav-username"></span>
+                    <button id="logout-btn" class="btn btn-secondary btn-sm">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Основной контент -->
+    <main id="app"></main>
+
+    <!-- Уведомления -->
+    <div id="notifications-container"></div>
+
+    <!-- Скрипты -->
+    <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
+

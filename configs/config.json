@@ -1,0 +1,10 @@
+{
+  "db_path": "./forum.db",
+  "http_port": "8080",
+  "cookie" : {
+    "name": "session_token",
+    "ttl_hours": 24
+  },
+  "static_path": "/web/static",
+  "allowed_origins": ["http://localhost:8080"]
+}
